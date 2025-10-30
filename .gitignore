@@ -1,0 +1,28 @@
+# === ARCHIVOS GENERALES ===
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# === CONFIGURACIÓN LOCAL ===
+local.properties
+.env
+*.keystore
+*.jks
+
+# === CARPETAS DE ANDROID ===
+/android/.gradle/
+/android/build/
+/android/**/build/
+android/.idea/
+android/.cxx/
+android/captures/
+
+# === ARCHIVOS DE COMPILACIÓN ===
+*.apk
+*.ap_
+
+# === PHP ===
+/backend/vendor/
+/backend/.env
+/backend/.vscode/
